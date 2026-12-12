@@ -12,6 +12,8 @@ STM32F407 (STM32F4-Discovery) tabanlı, orta irtifa roketleri için geliştirilm
 
 Bu uçuş bilgisayarı sistemiyle **TEKNOFEST Orta İrtifa Roket Yarışması**'nda **95 üzerinden 89.5 puan** aldık.
 
+🎥 **Test videosu:** Sistemin test videosuna [LinkedIn paylaşımımızdan](https://lnkd.in/p/dr-4GACV) ulaşabilirsiniz.
+
 ---
 
 ## İçindekiler

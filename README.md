@@ -217,7 +217,7 @@ Sabit ivme (constant-acceleration) modeli kullanılır:
 ```math
 \mathbf{x} = \begin{bmatrix} h \\ v \\ a \end{bmatrix}, \qquad
 F = \begin{bmatrix} 1 & \Delta t & \tfrac{1}{2}\Delta t^2 \\ 0 & 1 & \Delta t \\ 0 & 0 & 1 \end{bmatrix}, \qquad
-Q = \operatorname{diag}(0.05,\ 0.5,\ 2.0)\,\Delta t
+Q = \mathrm{diag}(0.05,\ 0.5,\ 2.0)\,\Delta t
 ```
 
 | Ölçüm | `H` | `R` | Varsayılan ölçüm gürültüsü |
